@@ -1,0 +1,20 @@
+{
+  "name": "awsgi2",
+  "package": "awsgi2",
+  "version": "1.0.0",
+  "title": "مكتبة awsgi2 — مكتبة awsgi2 للغة APL للغة APL",
+  "description": "مكتبة awsgi2 للغة APL. كلمات عربية للغة APL تلف حزمة awsgi2.",
+  "entry": "awsgi2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "awsgi2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "awsgi2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-awsgi2"
+}
