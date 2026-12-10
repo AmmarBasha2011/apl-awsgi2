@@ -3,7 +3,7 @@
  "package": "awsgi2",
  "version": "1.0.0",
  "title": "مكتبة awsgi2 للغة APL",
- "description": "مكتبة awsgi2 للغة APL. كلمات عربية للغة APL تلف حزمة awsgi2.",
+ "description": "بوابة WSGI لواجهة AWS API Gateway بأسماء عربية: بناء الاستجابات وجسمها.",
  "entry": "awsgi2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
